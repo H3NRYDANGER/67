@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="M,.*S0_D9-WhAzO5sUHW" x="-8" y="-186"></block><block type="device_forever" id="x;{HXpO~o0Vn)y[leE!y" x="103" y="-118"></block><block type="device_show_leds" id="%p/{/@5G?2,L]x[0ml`9" disabled-reasons="pxt_automatic_disabled" x="0" y="0"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></xml>
